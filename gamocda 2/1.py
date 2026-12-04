@@ -1,0 +1,1 @@
+# პითონში გვაქვს integrer,float,string 

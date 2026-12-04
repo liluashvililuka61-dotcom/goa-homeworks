@@ -1,0 +1,6 @@
+print (12>4)
+print (2<4)
+print(17>=8)
+print (25<=22)
+print (7==7)
+print (6!=9)
